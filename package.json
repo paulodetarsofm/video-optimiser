@@ -1,0 +1,13 @@
+{
+  "name": "video-optimiser",
+  "description": "A tool for optimising videos (MP4/MOV/MKV/M4V), reducing their file size without compromising the legibility of text where it appears in slide presentations, for example.",
+  "version": "1.0.0",
+  "author": "Paulo de Tarso Furtado Machado",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulodetarsofm/video-optimiser.git"
+  },
+  "scripts": {
+    "process": "bash ./optimise-videos.sh"
+  }
+}
